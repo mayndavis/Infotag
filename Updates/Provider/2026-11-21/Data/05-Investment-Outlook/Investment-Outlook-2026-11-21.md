@@ -1,3 +1,7 @@
+> **QUARANTINED — 29 November 2026:** This document is preserved for audit history only. Its quantitative claims and/or source trail have not passed the Infotag evidence standard. Do not use it as verified investment research or feed it into production website rankings until claim-level source retrieval, verification and calculation checks are complete.
+
+---
+
 # Multi-Year Technology Investment Scenarios (2027–2031): 2026-11-21
 
 **Prepared:** 2026-11-21 | **Coverage Window:** 2026-11-18 to 2026-11-21  
