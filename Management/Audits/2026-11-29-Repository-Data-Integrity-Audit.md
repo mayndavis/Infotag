@@ -248,3 +248,38 @@ Because F-009 through F-016 are critical release blockers, both scheduled public
 - `Management/Automation/README.md` and `AUTOMATION-STATUS.md` now record the suspension. Historical execution entries are retained as historical records, not current enabled-state evidence.
 
 The recursive inventory is complete. The content-level audit remains partial until all 137 files, historical quantitative claims, source URLs and market-data calculations have been checked. No accuracy certification is made.
+
+
+### F-018 — 21 November publication package contains unsupported claims labelled VERIFIED
+**Severity:** Critical  
+**Evidence:** The 21 November fact-check report labels 17 claims as VERIFIED or PARTIALLY VERIFIED and cites the hard-coded baseline records described in F-009. Examples include NVIDIA B300/HBM3e specifications, TSMC AP8 capacity, Microsoft capex allocation, AWS Trainium2 deployment, SK hynix HBM4 allocation, Vertiv backlog and Google TPUv7 telemetry. The source collector never retrieved the cited source documents. Multiple cited URLs were inaccessible or did not resolve to the claimed document.  
+**Impact:** The 21 November package cannot be relied upon as verified research. The 100% Traceable / Corroborated label in its master report is false.  
+**Disposition:** Quarantined the dated package in its README and metadata; added prominent notices to its master report, fact-check report and investment outlook. Company-specific files remain covered by the dated package quarantine. All claims require re-sourcing before re-publication.
+
+### F-019 — 31 October historical market report contains unreconciled market data
+**Severity:** High  
+**Evidence:** The 31 October fact-check report explicitly says some market-return figures came from provider-specific snapshots and were not independently verified. It includes market-cap estimates such as NVIDIA $4.94T, Apple $5.03T and Microsoft $3.88T, annual return series, five-year return snapshots (including NVIDIA +1,010.5%) and 2026 YTD observations. The report's own caveats acknowledge inconsistent dates and methodologies. These figures were not reconciled in this audit to exchange-origin data or a consistent total-return methodology.  
+**Impact:** The report's tables can be mistaken for a verified historical dataset even though the source basis and measurement definitions are inconsistent.  
+**Disposition:** Quarantined the 31 October update metadata and README and added a warning to the report itself. Preserve as historical audit material only until all figures are re-sourced and recalculated.
+
+### F-020 — Initial website brief dataset contains unverified generated records
+**Severity:** Critical  
+**Evidence:** `data/initial_briefs.json` contains nine generated briefs. Seven exactly correspond to the hard-coded baseline records in `automation/sources.py`; two are RSS-derived summaries that were not opened and checked at claim level by the original pipeline. Each brief has a single source URL, and the original records were not claim-verified.  
+**Impact:** Any website or client that consumes this JSON as trusted investment data can display unsupported claims.  
+**Disposition:** All nine records have been marked `qualityStatus: QUARANTINED_PENDING_REVERIFICATION` and `verificationStatus: UNVERIFIED`. Added `data/README.md` with the consumption warning. The website must explicitly filter quarantined records and must not promote them to verified rankings or investment signals.
+
+## Quarantine and containment changes
+
+- Marked `Updates/Provider/2026-10-31/metadata.json` as `quarantined` and added a visible warning to its README and historical fact-check report.
+- Marked `Updates/Provider/2026-11-21/metadata.json` as `quarantined` and added a visible warning to its README, master report, fact-check report and investment outlook.
+- Marked all nine records in `data/initial_briefs.json` as unverified and quarantined.
+- Added a prominent repository-root data-integrity notice.
+- Suspended both scheduled publication mechanisms: GitHub Actions workflow and the ChatGPT automation.
+
+## Current audit progress
+
+- Complete recursive inventory: **245 entries / 137 files**, tree response not truncated.
+- Metadata JSON files: **10** parsed; metadata report paths checked against the recursive inventory and found to exist.
+- Critical automation path: inspected, with multiple critical false-verification defects identified.
+- Execution logs: inspected through 29 November; 21 November code-pipeline dry run distinguished from later ChatGPT-authored research publications.
+- Content-level review: **partial**. All 137 files have not yet undergone line-by-line claim verification. Source URL checks and historical market-data recalculation remain outstanding.
