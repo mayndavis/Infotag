@@ -21,6 +21,7 @@ Coverage is evidence-led. A category is not automatically included in every upda
   - [Provider](Updates/Provider/README.md): stable provider directory; provider identity is recorded in metadata.
   - [29 November 2026 update](Updates/Provider/2026-11-29/README.md): original technology report, global cross-asset addendum, and a limited equity-performance snapshot with explicit data-quality limitations.
 - [Management](Management/README.md): architecture, research standards, publishing operations, quality control, automation records, change log and indexes.
+- [Initial Data-Integrity Audit](Management/Audits/2026-11-29-Repository-Data-Integrity-Audit.md): current audit findings and limitations; not a full-repository certification.
 
 ## Dynamic update model
 
