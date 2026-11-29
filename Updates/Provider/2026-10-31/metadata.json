@@ -8,7 +8,7 @@
     "end": "2026-10-31"
   },
   "update_type": "initial_consolidated_research",
-  "status": "published",
+  "status": "quarantined",
   "version": 1,
   "topics_covered": [
     "technology_market_fact_check",
@@ -53,6 +53,8 @@
   "notes": [
     "Initial archive edition; coverage is longer than the routine three-day reporting interval.",
     "Topic and company arrays describe material coverage in this update and are not a fixed taxonomy.",
-    "Market figures and forecasts are time-specific and require re-verification before reuse."
-  ]
+    "Market figures and forecasts are time-specific and require re-verification before reuse.",
+    "QUARANTINE NOTICE (2026-11-29): This historical Grok-assisted market fact-check contains provider-snapshot market-cap and return figures that were not independently reconciled to primary exchange or issuer data. Do not use its market-price, market-cap or return tables as verified/current data until every figure is re-sourced and recalculated."
+  ],
+  "quality_status": "quarantined_pending_claim_and_source_reverification"
 }
