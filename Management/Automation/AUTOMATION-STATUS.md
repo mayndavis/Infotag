@@ -1,5 +1,8 @@
 # Automation Status
 
+> **SUSPENDED — 2026-11-29:** Automated publication is paused after the repository audit found hard-coded synthetic baseline research, invalid claim-verification logic and a technology-only source pipeline. The ChatGPT task automation is disabled and the GitHub Actions job has `if: false`. Existing scheduled status entries below describe historical runs only; they do not mean automation is currently enabled.
+
+
 - **Research cadence:** Daily scans; routine GitHub publications follow the 72-hour reporting interval, with interim publications reserved for material time-sensitive developments.
 - **Execution engines:** ChatGPT Automations daily scan (Africa/Nairobi); GitHub Actions repository workflow scheduled daily at 06:00 EAT (03:00 UTC).
 - **Last scan cutoff:** `2026-11-29 08:20:14 EAT`
