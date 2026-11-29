@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "update_id": "chatgpt-2026-11-29-routine-google-spacex-compute-capacity",
+  "provider": "ChatGPT",
+  "publication_date": "2026-11-29",
+  "coverage_period": {
+    "start": "2026-11-28",
+    "end": "2026-11-29",
+    "start_timestamp": "2026-11-28T08:16:45+03:00",
+    "end_timestamp": "2026-11-29T08:20:14+03:00",
+    "timezone": "Africa/Nairobi"
+  },
+  "update_type": "routine_due_daily_scan_publication",
+  "status": "published",
+  "version": 1,
+  "topics_covered": [
+    "Alphabet-Google",
+    "SpaceX-compute-services",
+    "third-party-AI-compute-rental",
+    "NVIDIA-GPU-supply-chain",
+    "AI-infrastructure-capital-intensity",
+    "Anthropic-compute-capacity-background"
+  ],
+  "companies_and_organisations_covered": [
+    "Alphabet",
+    "Google",
+    "SpaceX",
+    "NVIDIA",
+    "Anthropic"
+  ],
+  "report": {
+    "path": "Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md",
+    "format": "text/markdown"
+  },
+  "reports": [
+    {
+      "path": "Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md",
+      "format": "text/markdown"
+    },
+    {
+      "path": "Data/03-Company-Research/Alphabet/Alphabet-SpaceX-Compute-Capacity-Update-2026-11-29.md",
+      "format": "text/markdown"
+    },
+    {
+      "path": "Data/04-Industry-Analysis/AI-Infrastructure/Third-Party-AI-Compute-Rental-Economics-2026-11-29.md",
+      "format": "text/markdown"
+    },
+    {
+      "path": "Data/06-Sources-and-References/Source-Register-2026-11-29.md",
+      "format": "text/markdown"
+    }
+  ],
+  "source_references": {
+    "count": 3,
+    "current_window_count": 1,
+    "primary_background_count": 2,
+    "count_basis": "Three unique documents used: one current-window Reuters report and two primary SEC filings used to verify existing Google and Anthropic compute agreements.",
+    "verification_note": "The new Google-interest statement is reported by Reuters and attributed to Elon Musk; Google and SpaceX did not confirm a new agreement. The two SEC filings verify existing contract terms only. No 100% verification claim is made."
+  },
+  "notes": [
+    "The routine 72-hour interval from the 2026-11-25 publication became due at 2026-11-28 08:49:02 EAT. This is the first daily scan after that due time.",
+    "The 2026-11-26, 2026-11-27 and 2026-11-28 daily windows were already published separately; this update covers only the new scan window and does not duplicate them.",
+    "Reuters published the current-window report on 2026-11-28 at 09:18 UTC, within the coverage window.",
+    "The Google-SpaceX agreement is documented in a SpaceX SEC FWP filed 2026-06-05. Actual GPU delivery, utilization and exercise of termination rights are unknown.",
+    "The Anthropic compute agreement is disclosed in SpaceX's SEC Form 424B4 filed 2026-06-12. It is historical background, not a new current-window event.",
+    "The FCC Starmind authorization was dated 2026-11-25 and is outside the coverage window. No Starmind compute capacity is treated as operational or part of the Google agreement.",
+    "No other material new company-specific operating announcement or filing was verified for the priority-company list in this window.",
+    "No current valuation dataset, incremental ROIC calculation or price target was assembled."
+  ]
+}
