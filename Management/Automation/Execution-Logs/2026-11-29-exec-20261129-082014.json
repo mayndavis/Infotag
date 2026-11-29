@@ -60,7 +60,8 @@
     "Updates/README.md",
     "Management/Indexes/UPDATE-INDEX.md",
     "Management/Change-Log/CHANGELOG.md",
-    "Management/Automation/README.md"
+    "Management/Automation/README.md",
+    "Management/Automation/AUTOMATION-STATUS.md"
   ],
   "commit_chain": [
     "71447d97ab35680210772c948731d8d2f01d55e6",
@@ -75,8 +76,14 @@
     "3dcb87ddbc0d388b07f6e2a913c59f9896317d33"
   ],
   "verification": {
-    "metadata_json_parsed_before_publication": true,
+    "metadata_json_parsed": true,
     "source_documents_opened_and_checked": true,
-    "final_github_readback": "pending"
-  }
+    "pre_status_readback": {
+      "status": "passed",
+      "paths_verified": 11,
+      "details": "All 11 non-status paths were fetched again after their latest writes. metadata.json parsed successfully and every report path listed in metadata existed."
+    },
+    "status_file_readback": "To be fetched and verified after the final automation-status update."
+  },
+  "execution_log_initial_commit": "f91c7764c5a8a93c7a4a49d9a67f28d5e810e4e5"
 }
