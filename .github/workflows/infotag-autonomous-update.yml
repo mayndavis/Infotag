@@ -33,6 +33,9 @@ concurrency:
 jobs:
   research-and-publish:
     name: Autonomous Intelligence & Publishing Cycle
+    # TEMPORARILY SUSPENDED: audit found synthetic baseline records and invalid verification logic.
+    # Re-enable only after source ingestion, claim verification, market-data controls and regression tests are repaired.
+    if: false
     runs-on: ubuntu-latest
 
     steps:
