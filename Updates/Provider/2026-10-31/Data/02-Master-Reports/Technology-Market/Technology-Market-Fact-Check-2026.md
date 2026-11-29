@@ -1,3 +1,7 @@
+> **QUARANTINED — 29 November 2026:** This document is preserved for audit history only. Its quantitative claims and/or source trail have not passed the Infotag evidence standard. Do not use it as verified investment research or feed it into production website rankings until claim-level source retrieval, verification and calculation checks are complete.
+
+---
+
 # Technology Market Fact-Check, October 2026 Developments, and Investor Outlook (2027--2031)
 
 **Prepared:** 31 October 2026\
