@@ -1,13 +1,17 @@
 # NVIDIA Market-Data Correction — 29 November 2026
 
-**Status:** Verified correction notice  
+**Status:** Secondary-source correction notice; primary exchange reconciliation pending  
 **Instrument:** NVIDIA Corporation (NASDAQ: NVDA)  
 **Currency:** USD  
 **Correction issued:** 2026-11-29 17:02 EAT  
 **Latest completed regular session:** 2026-11-27  
 **Affected claim:** NVIDIA market capitalization shown as approximately $3.4T and share performance shown as +156%.
 
-## Corrected figures
+## Secondary-source cross-check figures
+
+**Verification limitation:** The values below are cross-checked against secondary market-data providers. No Nasdaq-origin feed, official consolidated tape record or licensed exchange-origin dataset was retrieved for this correction. Treat the figures as provisional secondary-source observations until that reconciliation is completed. The unsupported +156% one-year claim is not validated by the listed sources, but this notice does not certify the replacement figures as primary-source verified.
+
+
 
 | Field | Incorrect / challenged repository figure | Verified reference figure | As-of / definition |
 |---|---:|---:|---|
