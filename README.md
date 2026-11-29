@@ -1,3 +1,5 @@
+> **Data-integrity notice — 29 November 2026:** The 31 October 2026 market fact-check and 21 November 2026 automated research package are quarantined pending source and claim re-verification. The `data/initial_briefs.json` records are also quarantined. Do not treat them as verified investment information. Automated publication is suspended while the underlying research pipeline is repaired. See the [audit report](Management/Audits/2026-11-29-Repository-Data-Integrity-Audit.md).
+
 # Infotag
 
 Infotag is a structured, source-backed research archive for the global investment universe. It studies public markets, companies, sectors, economies, asset classes, trading conditions, policy, commodities, regulation and material geopolitical developments.
