@@ -19,9 +19,15 @@ The repository has a sound stated mandate—global, evidence-led investment rese
 
 ## Scope and audit limitation
 
-The GitHub connection allowed direct reads of known file paths and repository metadata. The repository code-search index was unavailable/unindexed, and the available connector actions did not expose a recursive repository-tree listing. A complete inventory of every file and every claim could therefore not be established in this execution.
+The Git Trees API was used to obtain a complete recursive inventory of the current main branch. It returned 245 tree entries, comprising 137 files (91 Markdown, 22 JSON, 18 Python and 6 other text/configuration files), with no truncation. The current audit has inspected the automation engine, tests, workflow, execution logs, management controls and selected recent reports. The inventory is complete; the content-level claim audit of all 137 files is still in progress.
 
-The files below were fetched directly from GitHub. This is a targeted sample audit, not a claim that every repository file has been examined.
+## Repository inventory
+
+- Recursive tree entries: 245 (not truncated)
+- Files (blobs): 137
+- Directories (trees): 108
+- File extensions: 91 Markdown, 22 JSON, 18 Python, 2 TXT, 1 YAML, 1 editorconfig, 1 example and 1 gitignore.
+- Total reported blob size: 759,986 bytes.
 
 ## Files inspected
 
@@ -53,6 +59,91 @@ Recent publications and data:
 - Updates/Provider/2026-11-26/Data/03-Company-Research/NVIDIA/NVIDIA-Update-2026-11-26.md
 - Updates/Provider/2026-11-26/Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-26.md
 - Updates/Provider/2026-11-25/README.md
+
+## Additional critical automation findings — 29 November 2026
+
+### F-009 — Hard-coded synthetic baseline records are injected as research sources
+**Severity:** Critical
+
+**Evidence:** `automation/sources.py`, method `get_verified_baseline_sources()`, defines seven fixed records in source code. Each record contains a title, publisher, date, URL, tier, ticker list, summary and raw research text. `collect_all_sources()` inserts these records into the source set before fetching live feeds. The record text is not downloaded from the cited URL or parsed from the original source during collection.
+
+Several URLs are generic, inaccessible or do not match the claimed publication. For example, the TSMC record points to a URL that returned 404 when opened; the Amazon baseline URL did not resolve, while the official Amazon page located for Trainium2 is dated 3 December 2024 and states 30–40% better price performance, not the claimed 14 November 2026 deployment story. The Vertiv IR site shows a real 28 October 2026 Q3 release with 61% net-sales growth and organic orders growth over 100%, not the hard-coded 34% backlog-growth claim attributed to a different non-resolving URL.
+
+**Impact:** The pipeline can publish invented or misattributed figures while presenting them as source-backed facts. This is a direct root cause of false information in Infotag.
+
+**Disposition:** Critical release blocker. Hard-coded baseline records must be removed. Research facts must be constructed only from successfully retrieved, dated source documents whose content is retained and checked. Synthetic fixtures may exist only inside tests and must be visibly labelled as fixtures.
+
+### F-010 — Source tier is incorrectly treated as proof of verification
+**Severity:** Critical
+
+**Evidence:** `automation/fact_checker.py` sets every claim from `source_tier == 1` to `VERIFIED` and labels it a confirmed fact without validating that the URL exists, that the document was opened, that the publisher is authentic, or that the claim appears in the document. The test `test_tier1_source_is_verified` explicitly encodes this faulty assumption using an arbitrary SEC-looking URL and made-up content.
+
+**Impact:** The status `VERIFIED` is a label derived from a numeric source-tier field, not an evidence review. The resulting fact-check report overstates certainty.
+
+**Disposition:** Remove tier-only verification. Verification must be claim-level and depend on retrieved source text, exact claim support, source identity, date and any required independent corroboration. Default to `UNVERIFIED` when those checks have not run.
+
+### F-011 — Corroboration logic can produce false positives
+**Severity:** Critical
+
+**Evidence:** `FactChecker.evaluate_source_claim()` treats matching numbers from any source with a shared ticker or broad pillar as corroboration. It does not establish that both sources refer to the same event, metric definition, period, geography, unit or independent publisher. The `contradictions` collection is initialized but not used to detect conflicting values.
+
+**Impact:** Unrelated values can be counted as independent corroboration, and contradictions are not surfaced.
+
+**Disposition:** Replace numeric-overlap matching with claim/entity/metric/period matching and publisher independence checks. Implement explicit contradiction handling and tests for unrelated same-number records.
+
+### F-012 — Research pipeline is structurally technology-only
+**Severity:** Critical
+
+**Evidence:** `automation/config.py` defines only technology verticals (semiconductors, cloud, data centres, power/cooling, software/AI and capital efficiency), a technology-company watchlist, and feeds from SEC, arXiv AI, Hacker News and Ars Technica. `detect_pillars()` defaults unmatched text to `semiconductors`. `automation/run_pipeline.py` prints and describes itself as a technology investment intelligence pipeline. `ReportGenerator` writes a Technology Market report and hard-codes technology-specific industry narratives.
+
+**Impact:** The code cannot meet Infotag's intended global, cross-sector, cross-asset mandate. It will bias discovery and output toward technology even if the prompt says otherwise.
+
+**Disposition:** Rebuild source taxonomy and discovery around regions, sectors, asset classes and macro indicators. Remove the semiconductors default fallback. Do not claim global coverage until the configured source universe can support it.
+
+### F-013 — Report generator manufactures generic analysis and unsupported numerical scenarios
+**Severity:** Critical
+
+**Evidence:** `automation/investment_analyzer.py` generates fixed short-, medium- and long-term conclusions from templates rather than from evidence-backed financial models. `automation/report_generator.py` hard-codes multi-year scenarios including hyperscaler capex above 25% CAGR and inference TCO reduction of 35%, and hard-codes claims about cloud revenue growth exceeding 30% YoY. It also writes `Verification Status: 100% Traceable / Corroborated` and source-register text asserting every source was independently verified.
+
+**Impact:** The pipeline can produce precise-looking forecasts and certainty claims that are not derived from the source set. This is synthetic analysis, not validated research.
+
+**Disposition:** Remove hard-coded quantitative conclusions and blanket verification labels. Every number and inference must have traceable inputs, methodology, assumptions and uncertainty. Generate scenario values only from explicit model inputs and label them as scenarios.
+
+### F-014 — Publication validator does not validate factual integrity
+**Severity:** High
+
+**Evidence:** `automation/publisher.py` validates JSON syntax, a subset of metadata fields, existence of one primary report path and minimum Markdown length. It does not validate citations, source URLs, claim-to-source support, README links, all metadata report paths, market-data timestamps or calculation reproducibility. Its `dry_run` returns success after these shallow checks.
+
+**Impact:** A report with fabricated sources and unsupported claims can pass the so-called quality gate.
+
+**Disposition:** Expand validation to all applicable checks in `Publication-Checklist.md`; block publication when evidence is missing or unresolved.
+
+### F-015 — Pipeline can report publication success when push fails
+**Severity:** High
+
+**Evidence:** `GitHubPublisher.publish_update()` returns `success: True` when the local Git commit succeeds but `git push` fails, with `pushed: False`. `run_pipeline.py` then sets status to `SUCCESS` based only on `pub_result['success']`, logs files as published and prints a successful completion banner.
+
+**Impact:** Execution logs can claim GitHub publication when the commit exists only locally.
+
+**Disposition:** Make `pushed` and remote read-back mandatory for a published status. Use a separate local-commit or push-pending state; never report GitHub publication on push failure.
+
+### F-016 — Unit tests validate the flawed design rather than evidence integrity
+**Severity:** High
+
+**Evidence:** `tests/test_sources.py` only checks that baseline records have HTTP-looking URLs, nonempty titles and an allowed source-tier number. `tests/test_fact_checker.py` asserts any tier-1 record becomes verified. `tests/test_report_generator.py` uses the hard-coded baseline records as its input. These tests encode the false-positive behavior rather than testing real source retrieval or claim support.
+
+**Impact:** Passing tests create false confidence and do not protect against fabricated data.
+
+**Disposition:** Replace these tests with fixtures that explicitly remain unverified, source retrieval failure cases, claim-support matching, source independence, contradiction, market return arithmetic, stale quote and metadata/link integrity tests.
+
+### F-017 — Historical execution logs overstate the code pipeline's verification
+**Severity:** High
+
+**Evidence:** The 21 November execution log records an initial failure (`'set' object has no attribute 'extend'`) followed by a 6.54-second `SUCCESS` dry run with 9 sources, 17 claims and 17 reports generated, with commit SHA `dry-run-validated`. The tests for that run use the same hard-coded baseline. Later ChatGPT automation logs describe separate manually sourced publications and must not be conflated with successful operation of the Python/GitHub Actions pipeline.
+
+**Impact:** Historical status summaries can blur a dry-run validation, a ChatGPT-authored GitHub publication and a real automated code-pipeline publication.
+
+**Disposition:** Separate execution engines and status meanings in automation documentation and logs. Audit prior outputs generated from baseline records before trusting them.
 
 ## Findings
 
@@ -146,3 +237,14 @@ Unreconciled records must not be displayed as live, verified investment data. Mi
 Infotag has a credible global research mandate and useful source-attribution practices, but the inspected evidence does not justify trusting every figure in the repository. The November 29 stock snapshot is explicitly incomplete and secondary-source based. Metadata discoverability and quality-control documentation had concrete gaps, now corrected in part.
 
 Audit status remains PARTIAL. No claim is made that every repository file or every historical market figure has been verified.
+
+
+## Automation containment — 29 November 2026
+
+Because F-009 through F-016 are critical release blockers, both scheduled publication paths were suspended during the audit:
+
+- GitHub Actions workflow `.github/workflows/infotag-autonomous-update.yml`: research-and-publish job now has `if: false` pending remediation.
+- ChatGPT task automation `Infotag Research & Publish` (ID `6ae5a072b634819192df5dcd6fb212fd`): disabled successfully.
+- `Management/Automation/README.md` and `AUTOMATION-STATUS.md` now record the suspension. Historical execution entries are retained as historical records, not current enabled-state evidence.
+
+The recursive inventory is complete. The content-level audit remains partial until all 137 files, historical quantitative claims, source URLs and market-data calculations have been checked. No accuracy certification is made.
