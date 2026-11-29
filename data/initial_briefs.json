@@ -32,7 +32,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-tsmc-advanced-packaging-fab-ap8-grou",
@@ -65,7 +68,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-microsoft-corporation-sec-form-10-q",
@@ -93,7 +99,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-amazon-com-inc-aws-ai-infrastructure",
@@ -124,7 +133,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-sk-hynix-commits-16-high-hbm4-sample",
@@ -156,7 +168,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-vertiv-holdings-high-density-liquid",
@@ -184,7 +199,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-alphabet-inc-tpuv7-deep-dive-optical",
@@ -216,7 +234,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-meta-reconsiders-2030-net-zero-goal",
@@ -231,8 +252,8 @@
     ],
     "hardwareNodes": [],
     "sentiment": "neutral",
-    "executiveSignal": "Meta is \u201cre-evaluating\u201d 2030 sustainability goals. Will others follow?.",
-    "hardwareBottleneck": "Infrastructure and node analysis indicates: Meta is \u201cre-evaluating\u201d 2030 sustainability goals. Will others follow?... Packaging yield and thermal dissipation remain primary governors of deployment velocity.",
+    "executiveSignal": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?.",
+    "hardwareBottleneck": "Infrastructure and node analysis indicates: Meta is “re-evaluating” 2030 sustainability goals. Will others follow?... Packaging yield and thermal dissipation remain primary governors of deployment velocity.",
     "capitalEfficiency": "Financial and capital allocation implications: Capex deployment across META requires sustained revenue expansion to mitigate ROIC compression and manage multi-year balance sheet commitments.",
     "riskWatch": "1. Customer and foundry concentration risk at tier-1 manufacturing hubs. 2. Depreciation drag if enterprise inference demand normalizes faster than hyperscaler capex commitments.",
     "sources": [
@@ -244,7 +265,10 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   },
   {
     "id": "brief-20261121-amazon-fights-the-delivery-protectio",
@@ -275,6 +299,9 @@
       }
     ],
     "updatedAt": 1795258295842,
-    "version": 1
+    "version": 1,
+    "qualityStatus": "QUARANTINED_PENDING_REVERIFICATION",
+    "verificationStatus": "UNVERIFIED",
+    "qualityWarning": "Source document was not retrieved and claim-level support was not established by the original collector. Do not use for production rankings or investment conclusions."
   }
 ]
