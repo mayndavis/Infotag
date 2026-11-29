@@ -19,7 +19,7 @@ Coverage is evidence-led. A category is not automatically included in every upda
 
 - [Updates](Updates/README.md): chronological research publications.
   - [Provider](Updates/Provider/README.md): stable provider directory; provider identity is recorded in metadata.
-  - [29 November 2026 update](Updates/Provider/2026-11-29/README.md): original technology report plus a separately identified global-markets cross-asset addendum.
+  - [29 November 2026 update](Updates/Provider/2026-11-29/README.md): original technology report, global cross-asset addendum, and a limited equity-performance snapshot with explicit data-quality limitations.
 - [Management](Management/README.md): architecture, research standards, publishing operations, quality control, automation records, change log and indexes.
 
 ## Dynamic update model
