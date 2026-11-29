@@ -96,7 +96,7 @@ Disposition: Added Management/Quality-Control/Publication-Checklist.md and linke
 Severity: Medium.
 Management/Operations/README.md only describes the folder. Expected detailed publishing/correction procedure paths were not found.
 Impact: Publication, correction and rollback practices are not fully documented in the inspected management area.
-Disposition: Add a publishing-and-correction procedure and link it from the Operations README.
+Disposition: Added Management/Operations/Publishing-and-Correction-Procedure.md and linked it from the Operations README.
 
 ### F-008 — Historical NVIDIA report is about credit/governance, not share-price performance
 Severity: Medium.
