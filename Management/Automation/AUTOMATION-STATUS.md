@@ -5,7 +5,7 @@
 - **Last scan cutoff:** `2026-11-29 08:20:14 EAT`
 - **Publication completed:** `2026-11-29; routine Google / SpaceX compute-capacity update published to main; six research files created; chronological indexes, change log and automation records updated`
 - **Last execution ID:** `exec-20261129-082014`
-- **Last execution status:** `SUCCESS — source-backed routine publication committed; 11 non-status paths fetched and verified; final status file read-back pending immediately after this update`
+- **Last execution status:** `SUCCESS — source-backed routine publication committed; all 12 changed paths fetched and verified after their latest writes`
 - **Last research period covered:** `2026-11-28 08:16:45 EAT to 2026-11-29 08:20:14 EAT`
 - **Source records opened:** `3 unique documents used: one current-window Reuters report and two primary SEC filings used as background to verify existing Google and Anthropic compute agreements. The Reuters-reported statement about Google's interest is not independently confirmed by Google or SpaceX.`
 - **Material developments identified:** `Reuters reported that Elon Musk said Google was interested in renting additional computing capacity from SpaceX. No new agreement, quantity, price or timing was confirmed. The existing Google and Anthropic compute contract terms were checked against SpaceX SEC filings.`
@@ -23,7 +23,7 @@
 - Routine 72-hour interval: **The prior routine interval became due at 2026-11-28 08:49:02 EAT. The routine update was published on 2026-11-29. The next routine publication is due at 2026-12-02 08:20:14 EAT.**
 - Source verification: **Three unique documents were used: one Reuters report for the new statement and two primary SEC filings for existing Google and Anthropic contract terms. The new Google-interest statement is not company-confirmed.**
 - Metadata and path validation: **metadata.json parsed successfully; all four report/source paths listed in metadata exist; all 11 non-status paths were fetched after their latest writes.**
-- Final GitHub read-back: **The status file is being fetched after this update. The other 11 changed paths were already fetched and verified.**
+- Final GitHub read-back: **All 12 changed paths were fetched after their latest writes. The status file was fetched after its commit and its current content was checked.**
 - Recurring reliability: **Seven daily scan dates are now recorded (23–29 November). This remains a short operating history and is not evidence of long-term reliability.**
 
 - Daily ChatGPT scan: **Daily scan records exist for 2026-11-23 through 2026-11-28.** The short run history does not establish long-term reliability.
