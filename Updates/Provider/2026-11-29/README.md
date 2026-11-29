@@ -29,6 +29,10 @@ A separate global cross-asset scan was added after the original technology scan.
 
 - [Global Markets and Cross-Asset Research Addendum](Data/07-Global-Markets/Global-Markets-Cross-Asset-Research-Addendum-2026-11-29.md)
 - [Global Markets Source Register](Data/06-Sources-and-References/Global-Markets-Source-Register-2026-11-29.md)
+- [Global Equity and Stock Performance Snapshot](Data/07-Global-Markets/Global-Equity-and-Stock-Performance-Snapshot-2026-11-29.md)
+- [Market Performance Source Register](Data/06-Sources-and-References/Market-Performance-Source-Register-2026-11-29.md)
+
+The equity snapshot is a limited secondary-source observation: selected regional benchmark closes and S&P 500 constituent movers for 27 November. It is not a live quote feed, a complete global stock ranking, or an exchange-reconciled dataset.
 
 The addendum records Reuters' report that OPEC+ was expected, but had not yet officially confirmed, to keep first-quarter 2027 output targets unchanged. It also records specific Gulf-market session moves and associated shipping and geopolitical risks. World Bank and IMF publications are used as dated background context, not as new current-window events.
 
