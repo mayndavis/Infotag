@@ -21,7 +21,7 @@ Metadata describes the contents of one published update. It does not replace the
 | `coverage_period.start` | date string | First date covered. |
 | `coverage_period.end` | date string | Last date covered. |
 | `update_type` | string | Short machine-readable classification. |
-| `status` | string | Publication state, such as `draft`, `published`, or `superseded`. |
+| `status` | string | Publication state, such as `draft`, `published`, `superseded`, or `quarantined`. |
 | `version` | integer | Revision number for this dated update. |
 | `topics_covered` | string array | Topics with material coverage in the update. |
 | `companies_and_organisations_covered` | string array | Companies or organisations materially discussed. |
@@ -34,6 +34,7 @@ Metadata describes the contents of one published update. It does not replace the
 - `source_references.count_basis`: explains exactly what the count represents.
 - `source_references.verification_note`: qualifies incomplete or provisional references.
 - `notes`: short, update-specific qualifications.
+- `quality_status`: optional explicit data-quality state. Use `quarantined` when known source or calculation defects make the package unsafe for trusted consumption.
 
 Do not estimate a source count. If it cannot be established, omit the count or use `null` and explain why. Distinguish reference entries from unique publishers, URLs, and independently verified documents.
 
