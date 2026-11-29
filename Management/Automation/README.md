@@ -6,7 +6,7 @@
 - **Platform:** ChatGPT Automations
 - **Cadence:** Daily research scan; routine GitHub publications follow the repository's normal three-day cadence, with interim publications reserved for material time-sensitive events.
 - **Timezone:** Africa/Nairobi
-- **Status:** Enabled.
+- **Status:** SUSPENDED on 2026-11-29 pending critical data-integrity remediation. The scheduled ChatGPT automation is disabled; the GitHub Actions research-and-publish job is also disabled. Do not re-enable until the audit release gates pass.
 - **Delivery target:** mayndavis/Infotag, default branch.
 - **Research scope:** Global investment and markets research across regions, sectors and asset classes. Technology is one sector, not the project's centre.
 
