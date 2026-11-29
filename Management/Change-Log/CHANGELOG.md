@@ -1,5 +1,14 @@
 # Change Log
 
+## 2026-11-29 — Routine Google / SpaceX compute-capacity update
+
+- Published the daily research window 2026-11-28 08:16:45 EAT to 2026-11-29 08:20:14 EAT. The normal 72-hour interval from the 25 November routine update became due at 2026-11-28 08:49:02 EAT; this was the first scan after that due time.
+- Reuters reported that Elon Musk said Google was interested in renting additional SpaceX compute. No new agreement, quantity, price or timing was confirmed.
+- Verified the existing Google agreement against SpaceX's SEC Rule 433 filing and the existing Anthropic agreement against SpaceX's SEC Form 424B4. The filings disclose contract terms but do not establish actual delivery, utilization or realized margins.
+- Added a master report, Alphabet company report, AI-infrastructure report, metadata, README and source register.
+- Screened the 25 November Starmind FCC authorization and the Israel Ofek project coverage but did not count them as new current-window developments.
+- Updated chronological indexes and automation records. No historical research was overwritten.
+
 ## 2026-11-28 — Interim Cloud One security update
 
 - Published an interim report covering 2026-11-27 08:23:18 EAT to 2026-11-28 08:16:45 EAT after Reuters reported a breach of the U.S. Air Force's Cloud One platform.
