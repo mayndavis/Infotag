@@ -2,21 +2,29 @@
 
 - **Research cadence:** Daily scans; routine GitHub publications follow the 72-hour reporting interval, with interim publications reserved for material time-sensitive developments.
 - **Execution engines:** ChatGPT Automations daily scan (Africa/Nairobi); GitHub Actions repository workflow scheduled daily at 06:00 EAT (03:00 UTC).
-- **Last scan cutoff:** `2026-11-28 08:16:45 EAT`
-- **Publication completed:** `2026-11-28; interim Cloud One security and multi-cloud resilience update published to main; five research files and an execution log created; chronological and automation records updated`
-- **Last execution ID:** `exec-20261128-081645`
-- **Last execution status:** `SUCCESS — source-backed scan completed; interim publication committed; final read-back verification of all 11 changed paths completed after execution-log creation`
-- **Last research period covered:** `2026-11-27 08:23:18 EAT to 2026-11-28 08:16:45 EAT`
-- **Source records opened:** `2 unique documents: one Reuters investigative report and one CBS News follow-up. CBS obtained additional official comments but relies on Reuters for the breach account; the incident is not independently technically confirmed.`
-- **Material developments identified:** `Reuters reported a breach of the U.S. Air Force's Cloud One multi-cloud platform, with reported migration/update disruption and an alleged control-plane access path. The Air Force did not confirm or deny the specific incident; attacker, vulnerability, affected provider layer, scope and data theft remain unknown.`
-- **Reports generated:** `One master technology-market report and one cloud-infrastructure report on the reported Cloud One incident and multi-cloud resilience implications.`
-- **Claims verified:** `Reuters publication time and incident claims checked against the opened article. CBS follow-up timestamp and quoted Air Force/DoD statements checked. CBS is not an independent technical confirmation because its breach account relies on Reuters. No official incident notice, named vulnerability, provider attribution or data-exfiltration finding was established; no 100% verification claim made.`
-- **New research files published in this run:** `5: README, metadata, master report, cloud-infrastructure report and source register.`
+- **Last scan cutoff:** `2026-11-29 08:20:14 EAT`
+- **Publication completed:** `2026-11-29; routine Google / SpaceX compute-capacity update published to main; six research files created; chronological indexes, change log and automation records updated`
+- **Last execution ID:** `exec-20261129-082014`
+- **Last execution status:** `SUCCESS — source-backed routine publication committed; 11 non-status paths fetched and verified; final status file read-back pending immediately after this update`
+- **Last research period covered:** `2026-11-28 08:16:45 EAT to 2026-11-29 08:20:14 EAT`
+- **Source records opened:** `3 unique documents used: one current-window Reuters report and two primary SEC filings used as background to verify existing Google and Anthropic compute agreements. The Reuters-reported statement about Google's interest is not independently confirmed by Google or SpaceX.`
+- **Material developments identified:** `Reuters reported that Elon Musk said Google was interested in renting additional computing capacity from SpaceX. No new agreement, quantity, price or timing was confirmed. The existing Google and Anthropic compute contract terms were checked against SpaceX SEC filings.`
+- **Reports generated:** `One master technology-market report, one Alphabet company report and one AI-infrastructure report on third-party compute rental economics.`
+- **Claims verified:** `Reuters publication time and attributed Musk statement checked. SpaceX SEC Rule 433 filing checked for Google agreement terms; SpaceX SEC Form 424B4 checked for Anthropic agreement terms. Actual GPU delivery, utilization, realized revenue and any exercise of termination rights remain unknown. No 100% verification claim made.`
+- **New research files published in this run:** `6: README, metadata, master report, Alphabet company report, AI-infrastructure report and source register.`
 - **Existing chronological/governance files updated in this run:** `UPDATE-INDEX.md, Updates/README.md and CHANGELOG.md.`
-- **Automation records updated in this run:** `Automation README, this status file and one execution log. All 11 changed paths were fetched again after execution-log creation.`
-- **Research file commit SHAs:** `Master report 87e1d50482da87330e7ed1ff3f38a4f01d3e1335; cloud-infrastructure report d6ef8675baaf2926391c52e45b62ec08102305df; source register 3558ef65f8f26747c334e469539315cfccd7eeb2; metadata 108f3dd4aa5b61baf93a52f4a30b3b19585466c7; README 2cd835f49f085bb4a51c8fd413af2d2ea518dd36.`
+- **Automation records updated in this run:** `Automation README, this status file and one execution log. Twelve paths changed in total; the 11 non-status paths were fetched again and verified before this final status update.`
+- **Research file commit SHAs:** `README 71447d97ab35680210772c948731d8d2f01d55e6; metadata c9f07609af4548e6e4dc1778ac620106e9ab1133; master report ffeb605617d5bf35aa895e483592c241a06c4505; Alphabet report 9d0224179b593ccc73701c14d6b6b6ae29bc111f; AI-infrastructure report 2253a5a2aa9978eae83dde1b8bfe9939c1dc1e9e; source register 1b22f2688153e3841f2ad44d55cbe05e39b71d3f.`
 
 ## Operational Verification
+
+- Daily ChatGPT scan: **Daily scan records exist for 2026-11-23 through 2026-11-29.** This is still a short operating history and does not establish long-term reliability.
+- GitHub publishing: **The 2026-11-29 routine update was published to main with six research files, three chronological/governance updates, one automation README update, one execution log and this status update.**
+- Routine 72-hour interval: **The prior routine interval became due at 2026-11-28 08:49:02 EAT. The routine update was published on 2026-11-29. The next routine publication is due at 2026-12-02 08:20:14 EAT.**
+- Source verification: **Three unique documents were used: one Reuters report for the new statement and two primary SEC filings for existing Google and Anthropic contract terms. The new Google-interest statement is not company-confirmed.**
+- Metadata and path validation: **metadata.json parsed successfully; all four report/source paths listed in metadata exist; all 11 non-status paths were fetched after their latest writes.**
+- Final GitHub read-back: **The status file is being fetched after this update. The other 11 changed paths were already fetched and verified.**
+- Recurring reliability: **Seven daily scan dates are now recorded (23–29 November). This remains a short operating history and is not evidence of long-term reliability.**
 
 - Daily ChatGPT scan: **Daily scan records exist for 2026-11-23 through 2026-11-28.** The short run history does not establish long-term reliability.
 - GitHub publishing: **The 2026-11-28 interim update was committed to the default branch. Five new research files, three chronological/governance updates, two automation-document updates and one execution log were committed.**
@@ -29,6 +37,7 @@
 
 ## Recent Execution History
 
+| `exec-20261129-082014` | 2026-11-29T08:20:14+03:00 | **SUCCESS — routine published; 11 non-status paths read back** | 2026-11-28 08:16:45..2026-11-29 08:20:14 EAT | `ffeb605617d5bf35aa895e483592c241a06c4505` (master report; subsequent index and automation commits followed) | Not measured |
 | Execution ID | Scan cutoff / timestamp | Status | Research period | Research publication commit SHA | Duration |
 |---|---|---|---|---|---|
 | `exec-20261127-052318` | 2026-11-27T08:23:18+03:00 | **SUCCESS — interim published and verified** | 2026-11-26 08:54:41..2026-11-27 08:23:18 EAT | `48e48295aaa4646da0e475bbf79c977a6601a2a8` | Not measured |
