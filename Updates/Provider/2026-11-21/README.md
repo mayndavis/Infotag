@@ -1,3 +1,5 @@
+> **QUARANTINED — 29 November 2026:** This publication was generated from hard-coded baseline source records in the automation code. The cited source documents were not retrieved by the collector, multiple URLs are inaccessible or mismatched, and the `VERIFIED` labels are invalid. Do not rely on any research claim in this package until it is re-sourced and independently checked. Original files are preserved for audit history.
+
 # Update: 2026-11-21
 
 - **Provider:** ChatGPT
