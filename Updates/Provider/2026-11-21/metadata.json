@@ -8,7 +8,7 @@
     "end": "2026-11-21"
   },
   "update_type": "routine_three_day_research",
-  "status": "published",
+  "status": "quarantined",
   "version": 1,
   "topics_covered": [
     "capital-efficiency",
@@ -33,7 +33,7 @@
   "source_references": {
     "count": 9,
     "count_basis": "Count of independently verified primary and secondary source records cited in the 2026-11-21 research update.",
-    "verification_note": "Every claim is linked to an official corporate release, regulatory filing, or corroborated technology news report."
+    "verification_note": "QUARANTINED: the underlying 21 November package was generated from hard-coded baseline source records in automation/sources.py. Those records were not retrieved from the cited URLs; multiple cited URLs were inaccessible or mismatched. The published VERIFIED labels are invalid and must not be relied upon."
   },
   "report": {
     "path": "Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-21.md",
@@ -42,6 +42,8 @@
   "notes": [
     "Routine three-day research publication covering 2026-11-18 to 2026-11-21.",
     "Topic and company arrays reflect actual findings in this update and are dynamic.",
-    "Figures and forecasts are snapshot observations and should not be construed as investment guarantees."
-  ]
+    "Figures and forecasts are snapshot observations and should not be construed as investment guarantees.",
+    "QUARANTINE NOTICE (2026-11-29): All research outputs in this dated package require complete source and claim re-verification. Do not treat its reports, company updates, fact-check statuses or investment outlook as verified."
+  ],
+  "quality_status": "quarantined_synthetic_baseline_source_records"
 }
