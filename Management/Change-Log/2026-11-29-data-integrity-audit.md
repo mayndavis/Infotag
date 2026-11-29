@@ -25,3 +25,12 @@ Historical reports were not deleted or silently rewritten. The NVIDIA correction
 ## Validation
 
 GitHub accepted the changes. Changed files were fetched again for read-back verification. This entry does not certify the underlying market data or claim that every repository file has been audited.
+
+
+## Critical findings and containment update
+
+The subsequent recursive audit identified hard-coded baseline research records in the Python source collector, tier-only claim verification, false-positive corroboration logic, a technology-only feed taxonomy, generic templated investment analysis, shallow publication validation and success reporting that could confuse local commits with remote publication.
+
+The 21 November automated research package, the 31 October market fact-check and all nine initial website briefs have now been quarantined pending source-level re-verification. Both the GitHub Actions research job and the scheduled ChatGPT research automation have been suspended. The repository root and affected historical packages carry explicit warnings.
+
+The complete recursive file inventory is now available (245 entries, 137 files). The content-level audit remains partial; no all-files accuracy certification is made.
