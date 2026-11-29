@@ -1,0 +1,82 @@
+{
+  "execution_id": "exec-20261129-082014",
+  "provider": "ChatGPT",
+  "repository": "mayndavis/Infotag",
+  "branch": "main",
+  "publication_date": "2026-11-29",
+  "coverage_window": {
+    "start": "2026-11-28T08:16:45+03:00",
+    "end": "2026-11-29T08:20:14+03:00",
+    "timezone": "Africa/Nairobi"
+  },
+  "cadence": {
+    "normal_interval_hours": 72,
+    "previous_routine_publication": "2026-11-25T08:49:02+03:00",
+    "due_at": "2026-11-28T08:49:02+03:00",
+    "action": "Routine publication completed on the first daily scan after the due time. The 26, 27 and 28 November daily windows were already published separately and were not duplicated.",
+    "next_due_at": "2026-12-02T08:20:14+03:00"
+  },
+  "findings": [
+    {
+      "id": "F1",
+      "classification": "reported_statement_not_independently_confirmed",
+      "summary": "Reuters reported that Elon Musk said Google was interested in renting additional computing capacity from SpaceX.",
+      "source": "S1",
+      "new_agreement_confirmed": false,
+      "quantity_price_or_timing_disclosed": false
+    },
+    {
+      "id": "F2",
+      "classification": "historical_primary_disclosure",
+      "summary": "SpaceX SEC Rule 433 filing verifies existing Google agreement terms, including approximately 110,000 NVIDIA GPUs and a stated $920 million monthly fee from October 2026 through June 2029, subject to disclosed conditions and termination rights.",
+      "source": "S2"
+    },
+    {
+      "id": "F3",
+      "classification": "historical_primary_disclosure",
+      "summary": "SpaceX SEC Form 424B4 verifies disclosed Anthropic compute agreement terms, including approximately 325,000 NVIDIA GPUs and a stated $1.25 billion monthly fee through May 2029, subject to termination rights.",
+      "source": "S3"
+    }
+  ],
+  "source_accounting": {
+    "unique_documents_used": 3,
+    "current_window_documents": 1,
+    "primary_background_filings": 2,
+    "note": "The current-window Google-interest statement has one Reuters source. The two SEC filings verify existing contracts only. No blanket 100% verification claim."
+  },
+  "excluded_context": [
+    "SpaceX Starmind FCC authorization dated 2026-11-25 was outside the coverage window and was not counted as a new current-window event.",
+    "Israel Ofek data-centre coverage published 2026-11-28 was screened; the underlying project announcement and material scale update predate the coverage window, and no new primary project disclosure was verified."
+  ],
+  "files_created": [
+    "Updates/Provider/2026-11-29/README.md",
+    "Updates/Provider/2026-11-29/metadata.json",
+    "Updates/Provider/2026-11-29/Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md",
+    "Updates/Provider/2026-11-29/Data/03-Company-Research/Alphabet/Alphabet-SpaceX-Compute-Capacity-Update-2026-11-29.md",
+    "Updates/Provider/2026-11-29/Data/04-Industry-Analysis/AI-Infrastructure/Third-Party-AI-Compute-Rental-Economics-2026-11-29.md",
+    "Updates/Provider/2026-11-29/Data/06-Sources-and-References/Source-Register-2026-11-29.md"
+  ],
+  "files_updated": [
+    "Updates/README.md",
+    "Management/Indexes/UPDATE-INDEX.md",
+    "Management/Change-Log/CHANGELOG.md",
+    "Management/Automation/README.md"
+  ],
+  "commit_chain": [
+    "71447d97ab35680210772c948731d8d2f01d55e6",
+    "c9f07609af4548e6e4dc1778ac620106e9ab1133",
+    "ffeb605617d5bf35aa895e483592c241a06c4505",
+    "9d0224179b593ccc73701c14d6b6b6ae29bc111f",
+    "2253a5a2aa9978eae83dde1b8bfe9939c1dc1e9e",
+    "1b22f2688153e3841f2ad44d55cbe05e39b71d3f",
+    "108ff865edf703f919c42a94be313a93e8193f8b",
+    "21a83ef78e84c274319f7ec13d4e68aece8898e9",
+    "bb2a549ac7e30fd9f48039daf2d76d58ab7e36cc",
+    "3dcb87ddbc0d388b07f6e2a913c59f9896317d33"
+  ],
+  "verification": {
+    "metadata_json_parsed_before_publication": true,
+    "source_documents_opened_and_checked": true,
+    "final_github_readback": "pending"
+  }
+}
