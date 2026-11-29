@@ -1,3 +1,5 @@
+ > **QUARANTINED — 29 November 2026:** Historical market-cap and return figures in this report have not been reconciled to primary exchange data. Do not use its quantitative tables as verified or current investment data. The original document is preserved for audit history.
+
 # Update: 31 October 2026
 
 - **Provider:** ChatGPT
