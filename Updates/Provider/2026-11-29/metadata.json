@@ -12,7 +12,7 @@
   },
   "update_type": "routine_due_daily_scan_publication_with_global_markets_addendum",
   "status": "published",
-  "version": 2,
+  "version": 3,
   "topics_covered": [
     "Alphabet-Google",
     "SpaceX-compute-services",
@@ -66,6 +66,14 @@
     {
       "path": "Data/06-Sources-and-References/Source-Register-2026-11-29.md",
       "format": "text/markdown"
+    },
+    {
+      "path": "Data/07-Global-Markets/Global-Equity-and-Stock-Performance-Snapshot-2026-11-29.md",
+      "format": "text/markdown"
+    },
+    {
+      "path": "Data/06-Sources-and-References/Market-Performance-Source-Register-2026-11-29.md",
+      "format": "text/markdown"
     }
   ],
   "supplemental_research": [
@@ -103,6 +111,33 @@
         "count_basis": "Five unique documents opened: two current-window Reuters reports and three dated background/forward-looking documents.",
         "verification_note": "The OPEC+ first-quarter 2027 output policy was reported as expected and agreed in principle, not as an official final decision. Gulf market moves are specific reported closes and are not generalized to global market performance. No live synchronized cross-asset price feed was used."
       }
+    },
+    {
+      "title": "Global Equity and Stock Performance Snapshot",
+      "coverage_period": {
+        "start_timestamp": "2026-11-29T16:49:00+03:00",
+        "end_timestamp": "2026-11-29T16:56:00+03:00",
+        "timezone": "Africa/Nairobi"
+      },
+      "scope": [
+        "selected-global-equity-benchmarks",
+        "S&P-500-daily-constituent-movers"
+      ],
+      "reports": [
+        {
+          "path": "Data/07-Global-Markets/Global-Equity-and-Stock-Performance-Snapshot-2026-11-29.md",
+          "format": "text/markdown"
+        },
+        {
+          "path": "Data/06-Sources-and-References/Market-Performance-Source-Register-2026-11-29.md",
+          "format": "text/markdown"
+        }
+      ],
+      "source_references": {
+        "count": 6,
+        "count_basis": "Six listed source entries in the companion register; source entries are not all primary or independent.",
+        "verification_note": "Secondary-source snapshot only. Not a complete global stock universe, not a synchronized live feed, and not reconciled to exchange-origin data."
+      }
     }
   ],
   "source_references": {
@@ -118,6 +153,7 @@
     "The supplemental global-markets research is a separately identified same-day addendum. The original technology report and its source register were not rewritten.",
     "The supplemental scan explicitly broadens Infotag beyond technology and requires geographically, sectorally and asset-class balanced research.",
     "No current valuation dataset, incremental ROIC calculation or price target was assembled in the original technology scan.",
-    "No synchronized global equity, fixed-income, FX or commodity market-data feed was used for the supplemental scan."
+    "No synchronized global equity, fixed-income, FX or commodity market-data feed was used for the supplemental scan.",
+    "A supplemental equity-performance snapshot and its source register were added after the global cross-asset addendum. The snapshot is limited to selected regional index closes and S&P 500 constituent movers; it is not a complete global stock leaderboard or live quote feed."
   ]
 }
