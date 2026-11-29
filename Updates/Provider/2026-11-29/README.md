@@ -2,16 +2,16 @@
 
 - **Provider:** ChatGPT
 - **Publication date:** 2026-11-29
-- **Coverage window:** 2026-11-28 08:16:45 EAT to 2026-11-29 08:20:14 EAT
+- **Original technology-scan coverage window:** 2026-11-28 08:16:45 EAT to 2026-11-29 08:20:14 EAT
 - **Timezone:** Africa/Nairobi (UTC+03:00)
-- **Update type:** Routine publication after the 72-hour interval became due
+- **Update type:** Routine publication after the 72-hour interval became due, with a separately identified same-day global-markets addendum
 - **Metadata:** [metadata.json](metadata.json)
-- **Master report:** [Technology Market Research Report](Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md)
+- **Original master report:** [Technology Market Research Report](Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md)
 - **Alphabet report:** [Alphabet and SpaceX Compute-Capacity Update](Data/03-Company-Research/Alphabet/Alphabet-SpaceX-Compute-Capacity-Update-2026-11-29.md)
 - **Industry report:** [Third-Party AI Compute Rental Economics](Data/04-Industry-Analysis/AI-Infrastructure/Third-Party-AI-Compute-Rental-Economics-2026-11-29.md)
-- **Source register:** [Source Register](Data/06-Sources-and-References/Source-Register-2026-11-29.md)
+- **Original source register:** [Source Register](Data/06-Sources-and-References/Source-Register-2026-11-29.md)
 
-## Executive summary
+## Original technology-scan executive summary
 
 One material current-window development was verified:
 
@@ -21,21 +21,27 @@ The existing Google-SpaceX compute agreement is supported by a SpaceX SEC free-w
 
 A separate SpaceX SEC prospectus discloses an Anthropic compute-services agreement covering approximately 325,000 NVIDIA GPUs and a stated $1.25 billion monthly fee through May 2029, subject to termination rights. This is historical background, not a new development in the current coverage window. [S3]
 
-## Why this publication is routine
+## Supplemental global-markets research
 
-The normal 72-hour interval from the 25 November routine update became due at 2026-11-28 08:49:02 EAT. The 28 November daily scan ended at 08:16:45 EAT, before that deadline. This is the first scan after the due time.
+**Supplemental coverage window:** 2026-11-29 08:20:14 EAT to 2026-11-29 16:49:00 EAT.
 
-The 26, 27 and 28 November daily windows were already documented in their respective interim publications. This update therefore covers only the new period since the previous scan; it does not duplicate or silently rewrite those earlier reports.
+A separate global cross-asset scan was added after the original technology scan. It broadens the repository's coverage beyond technology and includes equities, fixed income, currencies, monetary policy, commodities, energy, geopolitics and financial stability.
 
-## Contents
+- [Global Markets and Cross-Asset Research Addendum](Data/07-Global-Markets/Global-Markets-Cross-Asset-Research-Addendum-2026-11-29.md)
+- [Global Markets Source Register](Data/06-Sources-and-References/Global-Markets-Source-Register-2026-11-29.md)
 
-1. [Technology Market Research Report](Data/02-Master-Reports/Technology-Market/Technology-Market-Research-Report-2026-11-29.md)
-2. [Alphabet and SpaceX Compute-Capacity Update](Data/03-Company-Research/Alphabet/Alphabet-SpaceX-Compute-Capacity-Update-2026-11-29.md)
-3. [Third-Party AI Compute Rental Economics](Data/04-Industry-Analysis/AI-Infrastructure/Third-Party-AI-Compute-Rental-Economics-2026-11-29.md)
-4. [Source Register](Data/06-Sources-and-References/Source-Register-2026-11-29.md)
+The addendum records Reuters' report that OPEC+ was expected, but had not yet officially confirmed, to keep first-quarter 2027 output targets unchanged. It also records specific Gulf-market session moves and associated shipping and geopolitical risks. World Bank and IMF publications are used as dated background context, not as new current-window events.
+
+This addendum is a separately identified supplement. The original technology report and its original source register have not been rewritten.
+
+## Why the original publication was routine
+
+The normal 72-hour interval from the 25 November routine update became due at 2026-11-28 08:49:02 EAT. The 28 November daily scan ended at 08:16:45 EAT, before that deadline. The 29 November scan was the first scan after the due time.
+
+The 26, 27 and 28 November daily windows were already documented in their respective interim publications. The original technology report therefore covers only its stated new period and does not duplicate or silently rewrite those earlier reports.
 
 ## Source quality
 
-Three unique documents were used: one current-window Reuters report and two primary SEC disclosures used to verify the terms of existing compute agreements. The Reuters report is the only source for the new statement about Google's interest; it is not independently confirmed by Google or SpaceX. No 100% verification claim is made.
+The original technology report used three unique documents: one current-window Reuters report and two primary SEC disclosures used to verify existing compute agreements. The Reuters report is the only source for the new statement about Google's interest; it is not independently confirmed by Google or SpaceX.
 
-The SpaceX Starmind FCC authorization dated 25 November and the Israel Ofek data-centre project were screened as context but not counted as new current-window developments. Their underlying decisions or project announcements predate this scan window.
+The supplemental global-markets addendum used five unique documents: two current-window Reuters reports and three dated institutional or Reuters background documents. It explicitly distinguishes official policy from reports of an expected decision, observed regional market closes from broader global performance, and current events from background risk analysis. No 100% verification claim is made.
